@@ -152,4 +152,11 @@ if (payForm) {
             ["cvc",    function (v) { return /^\d{3}$/.test(v); },                  "CVC must be 3 digits."]
         ], event);
     });
+
 }
+
+// ---------- 4) My purchases: show the latest status after going back ----------
+// when the browser shows an old saved copy of the page (Back button), reload it
+window.addEventListener("pageshow", function (event) {
+    if (event.persisted && document.querySelector(".purchases")) location.reload();
+});

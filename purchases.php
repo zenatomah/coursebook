@@ -4,7 +4,7 @@
 
 require "includes/db.php";
 require_login();
-
+header("Cache-Control: no-store");   // do not keep an old copy: always show the latest status
 $userId = $_SESSION['user_id'];
 
 // READ: purchases joined with courses
