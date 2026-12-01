@@ -1,8 +1,8 @@
 <?php
-// =============================================
+
 // index.php : Courses page (catalog)
 // Shows every course from the "courses" table
-// =============================================
+
 require "includes/db.php";
 
 $title = "Courses";
