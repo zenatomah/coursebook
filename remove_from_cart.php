@@ -1,8 +1,7 @@
 <?php
-// =============================================
+
 // remove_from_cart.php : DELETE one course from the cart
-// Example link: remove_from_cart.php?id=5
-// =============================================
+
 require "includes/db.php";
 require_login();
 

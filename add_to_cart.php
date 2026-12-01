@@ -26,7 +26,7 @@ mysqli_stmt_execute($check);
 mysqli_stmt_store_result($check);
 
 if (mysqli_stmt_num_rows($check) == 0) {
-    // INSERT operation
+    // INSERT 
     $stmt = mysqli_prepare($conn, "INSERT INTO cart (user_id, course_id) VALUES (?, ?)");
     mysqli_stmt_bind_param($stmt, "ii", $userId, $courseId);
     mysqli_stmt_execute($stmt);
